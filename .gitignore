@@ -1,0 +1,6 @@
+# Source screen recordings — keep locally, commit only the generated GIFs
+assets/*.mov
+assets/*.mp4
+
+# macOS
+.DS_Store
